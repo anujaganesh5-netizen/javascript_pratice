@@ -1,0 +1,35 @@
+<html>
+<body>
+    <div >
+        <h2>Day 1:JavaScript</h2>
+        <p>How to use if ..elseif..else in javascript using button and output display in console in inspect</p>
+        <button id="mybutton">Grade</button>
+    </div>
+    <script>
+        let marksCheckButton=document.getElementById('mybutton');
+       function mybutton() {
+         console.log("Check the 'mybutton' these");
+         let grade=54;
+         if (grade>=95 & grade<=100){
+            console.log("A");
+         }
+         else if (grade<95 & grade>=75){
+           console.log("B");
+         }
+         else if (grade<75 & grade>=55){
+            console.log("C");
+         }
+         else if(grade<55 & grade>=45){
+            console.log("D");
+         }
+         else if(grade<45 & grade>=35){
+            console.log("E");
+         }
+         else{
+            console.log("Fail");
+         }
+       }
+       marksCheckButton.onclick = mybutton;
+    </script>
+</body>
+</html>
